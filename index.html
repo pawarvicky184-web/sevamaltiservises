@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="सेवा मल्टिसर्व्हिसेस, घनसावंगी — सरकारी दाखले, ऑनलाइन सेवा, पॅन कार्ड, प्रिंटिंग व डिजिटल सेवा.">
+<meta name="theme-color" content="#123b75">
+<title>सेवा मल्टिसर्व्हिसेस | घनसावंगी</title>
+<style>
+:root{--navy:#123b75;--blue:#1769b5;--gold:#ffbd45;--ink:#17243a;--muted:#64748b;--bg:#f4f7fc;--line:#e2e8f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#fff;z-index:9;box-shadow:0 2px 14px #102c5012}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:900;font-size:18px}.mark{height:43px;width:43px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--navy));color:white;display:grid;place-items:center;font-size:21px}
+.logo small{display:block;color:var(--muted);font-size:11px;font-weight:600}nav{display:flex;gap:20px;font-size:14px;font-weight:700;color:#43516a}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:10px;background:var(--gold);font-weight:800;color:#2c2b25;border:0;cursor:pointer}
+.hero{background:radial-gradient(circle at 85% 20%,#3c85c9 0,transparent 27%),linear-gradient(120deg,#0d2e60,#1769aa);color:#fff;padding:64px 0 58px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:32px;align-items:center}.eyebrow{color:#ffda91;font-size:13px;font-weight:800;letter-spacing:1px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.15;margin:12px 0}.hero p{font-size:17px;color:#e2edff;max-width:650px}
+.hero-card{border:1px solid #ffffff40;background:#ffffff12;border-radius:20px;padding:25px}.hero-card .symbol{font-size:42px}.hero-card h3{margin:5px 0}.hero-card p{font-size:14px;margin:0}
+.ticker{background:#fff4d8;color:#714800;padding:10px 0;font-weight:700;overflow:hidden;white-space:nowrap}
+.ticker span{display:inline-block;padding-left:100%;animation:slide 25s linear infinite}@keyframes slide{to{transform:translateX(-100%)}}
+section{padding:58px 0}.heading{text-align:center;margin-bottom:28px}.heading small{color:var(--blue);font-weight:800;letter-spacing:1px}.heading h2{margin:4px 0;color:var(--navy);font-size:clamp(26px,4vw,36px)}.heading p{margin:0;color:var(--muted)}
+.search{max-width:620px;margin:0 auto 25px;display:flex;gap:8px}.search input{width:100%;padding:14px 16px;border:1px solid #cbd5e1;border-radius:11px;font:inherit;outline-color:var(--blue)}
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:22px}.filter{padding:8px 13px;border:1px solid var(--line);border-radius:30px;background:#fff;color:#43516a;font-weight:700;cursor:pointer}.filter.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{border:1px solid var(--line);border-radius:15px;padding:20px;background:#fff;box-shadow:0 7px 22px #183b6509}.card .ico{height:43px;width:43px;border-radius:12px;background:#eaf2ff;display:grid;place-items:center;font-size:22px}.card h3{color:var(--navy);margin:11px 0 4px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}.card .tag{display:inline-block;margin-top:12px;color:#1769aa;background:#edf5ff;padding:4px 9px;border-radius:20px;font-size:12px;font-weight:700}
+.no-results{text-align:center;color:var(--muted);padding:25px;display:none}
+.info-band{background:#fff8e9;border-block:1px solid #ffe5ad;text-align:center;padding:32px 15px}.info-band h2{margin:0;color:#945800}.info-band p{margin:5px 0 0;color:#755a2b}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.about-box{background:var(--bg);padding:26px;border-radius:17px}.about-box h3{margin-top:0;color:var(--navy)}.about-box p{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:20px;border:1px solid var(--line);border-radius:14px}.step b{color:var(--blue);font-size:22px}
+.contact{background:#102f5f;color:#fff;text-align:center;padding:45px 20px;border-radius:20px}.contact h2{font-size:30px;margin:0 0 7px}.contact p{color:#dce8fb}.contact .btn{margin:6px}
+footer{background:#0b2345;color:#dce6f5;padding:25px 0;text-align:center;font-size:13px}.muted-note{text-align:center;color:#7b8798;font-size:12px;margin-top:18px}
+.float{position:fixed;right:16px;bottom:16px;background:#159b50;color:#fff;padding:12px 17px;border-radius:30px;font-weight:800;box-shadow:0 7px 22px #0003;z-index:8}
+@media(max-width:760px){nav{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-card{max-width:430px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.hero{padding:48px 0}.search{display:block}.search input{margin-bottom:8px}}
+
+.documents{margin-top:13px;border-top:1px solid #e6edf5;padding-top:10px}
+.documents summary{cursor:pointer;color:#1769aa;font-weight:800;font-size:14px;list-style:none}
+.documents summary:after{content:"＋";float:right}
+.documents[open] summary:after{content:"−"}
+.documents p{margin:9px 0 0!important;padding:10px;background:#f4f7fc;border-radius:9px;color:#46566e!important;font-size:13px!important;line-height:1.65}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="mark">से</span><span>सेवा मल्टिसर्व्हिसेस<small>SEVA COMPUTER & MULTISERVICES • घनसावंगी</small></span></a>
+<nav><a href="#home">मुख्यपृष्ठ</a><a href="#services">सेवा</a><a href="#about">आमच्याबद्दल</a><a href="#contact">संपर्क</a></nav>
+<a class="btn" href="https://wa.me/917822039223" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+<main>
+<div class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">घनसावंगी • जालना • महाराष्ट्र</div><h1>तुमच्या डिजिटल<br>सेवांसाठी एकच ठिकाण!</h1>
+<p>सरकारी दाखले, ऑनलाइन सेवा, पॅन कार्ड, कागदपत्रे आणि विविध डिजिटल कामांसाठी सेवा मल्टिसर्व्हिसेसशी संपर्क साधा.</p>
+<a class="btn" href="#services">आमच्या सेवा पहा</a> <a class="btn" style="background:transparent;border:1px solid #ffffff80;color:#fff" href="tel:+917822039223">कॉल करा</a></div>
+<div class="hero-card"><div class="symbol">💻</div><h3>सेवा मल्टिसर्व्हिसेस</h3><p>मालक: विक्की पवार</p><p>मो. 7822039223</p><p style="color:#ffdc9b;font-weight:800;margin-top:12px">अर्जंट काढून मिळेल</p></div>
+</div></div>
+<div class="ticker"><span>उत्पन्न दाखला • रहिवासी दाखला • जात प्रमाणपत्र • नॉन-क्रीमी लेयर • EWS • पॅन कार्ड • पासपोर्ट • ड्रायव्हिंग लायसन्स • रेशन कार्ड • मतदान कार्ड • प्रिंटिंग • झेरॉक्स •</span></div>
+
+<section id="services"><div class="wrap">
+<div class="heading"><small>OUR SERVICES</small><h2>आमच्या सेवा</h2><p>सेवा शोधण्यासाठी नाव टाइप करा किंवा विभाग निवडा.</p></div>
+<div class="search"><input id="search" type="search" placeholder="सेवा शोधा (उदा. उत्पन्न दाखला, जात, पॅन कार्ड)..."></div>
+<div class="filters">
+<button class="filter active" data-filter="all">सर्व सेवा</button><button class="filter" data-filter="cert">शासकीय दाखले</button><button class="filter" data-filter="id">कार्ड व ओळखपत्र</button><button class="filter" data-filter="business">व्यवसाय सेवा</button><button class="filter" data-filter="other">इतर सेवा</button>
+</div>
+<div class="cards" id="cards">
+<article class="card" data-cat="cert"><div class="ico">💰</div><h3>उत्पन्न दाखला</h3><p>उत्पन्न प्रमाणपत्रासाठी अर्ज प्रक्रियेबाबत मार्गदर्शन.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>आधार कार्ड किंवा इतर ओळखपत्र, रहिवासी पुरावा, रेशन कार्ड (असल्यास), उत्पन्नाचा पुरावा/स्वयंघोषणापत्र, पासपोर्ट आकाराचा फोटो.</p></details><span class="tag">शासकीय दाखला</span></article>
+<article class="card" data-cat="cert"><div class="ico">🏠</div><h3>रहिवासी / डोमिसाईल</h3><p>रहिवासी व अधिवास प्रमाणपत्रासाठी सहाय्य.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>आधार कार्ड किंवा ओळखपत्र, पत्त्याचा पुरावा, जन्मतारीख/जन्मस्थळाचा पुरावा (लागू असल्यास), शाळा सोडल्याचा दाखला किंवा इतर वास्तव्याचा पुरावा, फोटो.</p></details><span class="tag">शासकीय दाखला</span></article>
+<article class="card" data-cat="cert"><div class="ico">📜</div><h3>जात प्रमाणपत्र</h3><p>जात प्रमाणपत्र अर्ज प्रक्रियेबाबत मार्गदर्शन.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>आधार कार्ड, पत्त्याचा पुरावा, अर्जदाराचा शाळा सोडल्याचा दाखला/जन्मनोंद, वडिलांचे किंवा नातेवाईकांचे जात प्रमाणपत्र/शाळेचा दाखला (उपलब्ध असल्यास), जात व वास्तव्याशी संबंधित जुने पुरावे, फोटो.</p></details><span class="tag">शासकीय दाखला</span></article>
+<article class="card" data-cat="cert"><div class="ico">📑</div><h3>नॉन-क्रीमी लेयर</h3><p>नॉन-क्रीमी लेयर प्रमाणपत्रासाठी सहाय्य.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>आधार कार्ड, जात प्रमाणपत्र, उत्पन्नाचा पुरावा, पालकांचे उत्पन्न/नोकरीविषयक कागदपत्रे (लागू असल्यास), रहिवासी पुरावा, फोटो.</p></details><span class="tag">शासकीय दाखला</span></article>
+<article class="card" data-cat="cert"><div class="ico">🎓</div><h3>EWS प्रमाणपत्र</h3><p>आर्थिकदृष्ट्या दुर्बल घटक प्रमाणपत्र अर्जाबाबत माहिती.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>आधार कार्ड, पत्त्याचा पुरावा, कुटुंबाच्या उत्पन्नाचा पुरावा, जमीन/मालमत्ता तपशील (लागू असल्यास), स्वयंघोषणापत्र, फोटो.</p></details><span class="tag">शासकीय दाखला</span></article>
+<article class="card" data-cat="cert"><div class="ico">🌾</div><h3>७/१२ व जमीन नोंदी</h3><p>७/१२ उतारा व संबंधित जमीन अभिलेख सेवांसाठी मदत.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>गट/सर्वे क्रमांक किंवा खाते क्रमांक, गावाचे नाव, खातेदाराचे नाव, उपलब्ध जुना ७/१२ किंवा ८अ उतारा. फेरफार/दुरुस्तीसाठी संबंधित अतिरिक्त पुरावे लागू शकतात.</p></details><span class="tag">शासकीय दाखला</span></article>
+<article class="card" data-cat="id"><div class="ico">🪪</div><h3>पॅन कार्ड</h3><p>पॅन कार्ड अर्ज व संबंधित ऑनलाइन प्रक्रियेसाठी सहाय्य.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>आधार कार्ड किंवा वैध ओळखपत्र, जन्मतारखेचा पुरावा, पत्त्याचा पुरावा (लागू असल्यास), अलीकडील फोटो आणि स्वाक्षरी (अर्जाच्या प्रकारानुसार).</p></details><span class="tag">कार्ड सेवा</span></article>
+<article class="card" data-cat="id"><div class="ico">🛂</div><h3>पासपोर्ट</h3><p>पासपोर्ट अर्ज प्रक्रियेबाबत मार्गदर्शन.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>पत्त्याचा पुरावा, जन्मतारखेचा पुरावा, ओळखपत्र, आवश्यक असल्यास जुना पासपोर्ट/विवाह किंवा नावबदल पुरावा. पोलीस पडताळणीसाठी अतिरिक्त कागदपत्रे लागू शकतात.</p></details><span class="tag">ओळखपत्र सेवा</span></article>
+<article class="card" data-cat="id"><div class="ico">🚘</div><h3>ड्रायव्हिंग लायसन्स</h3><p>लायसन्स अर्ज व संबंधित ऑनलाइन सेवांसाठी मदत.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>लर्नर लायसन्स (लागू असल्यास), वयाचा पुरावा, पत्त्याचा पुरावा, वैद्यकीय प्रमाणपत्र (लागू असल्यास), फोटो व अर्ज क्रमांक.</p></details><span class="tag">ओळखपत्र सेवा</span></article>
+<article class="card" data-cat="id"><div class="ico">🍚</div><h3>रेशन कार्ड</h3><p>रेशन कार्ड संबंधित अर्ज व दुरुस्ती प्रक्रियेबाबत सहाय्य.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>कुटुंबप्रमुखाचे ओळखपत्र, पत्त्याचा पुरावा, कुटुंबातील सदस्यांचे आधार तपशील, फोटो, जुने रेशन कार्ड (दुरुस्ती/नाव कमी-जास्त करण्यासाठी).</p></details><span class="tag">कार्ड सेवा</span></article>
+<article class="card" data-cat="id"><div class="ico">🗳️</div><h3>मतदान कार्ड</h3><p>मतदार नोंदणी व कार्ड संबंधित सेवांसाठी मदत.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>वयाचा पुरावा, सध्याच्या पत्त्याचा पुरावा, अलीकडील फोटो, मोबाईल नंबर आणि आवश्यक वैयक्तिक तपशील.</p></details><span class="tag">कार्ड सेवा</span></article>
+<article class="card" data-cat="business"><div class="ico">🏪</div><h3>शॉप ॲक्ट</h3><p>दुकान व आस्थापना नोंदणी प्रक्रियेबाबत सहाय्य.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>मालक/भागीदारांचे ओळखपत्र व पत्त्याचा पुरावा, दुकानाचा पत्ता पुरावा, भाडेकरार/मालकी कागदपत्र, व्यवसायाचे तपशील, कर्मचाऱ्यांची माहिती (लागू असल्यास).</p></details><span class="tag">व्यवसाय सेवा</span></article>
+<article class="card" data-cat="business"><div class="ico">🍽️</div><h3>फूड लायसन्स</h3><p>अन्न व्यवसाय परवाना अर्ज प्रक्रियेबाबत माहिती.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>अर्जदाराचे ओळखपत्र, व्यवसायाच्या जागेचा पत्ता पुरावा, व्यवसायाचा प्रकार व पत्ता, फोटो, व्यवसाय नोंदणी/जागेची कागदपत्रे आणि लागू असल्यास पाणी तपासणी/इतर परवाने.</p></details><span class="tag">व्यवसाय सेवा</span></article>
+<article class="card" data-cat="business"><div class="ico">📈</div><h3>उद्यम रजिस्ट्रेशन</h3><p>उद्यम नोंदणी प्रक्रियेसाठी सहाय्य.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>मालकाचा आधार क्रमांक, आधारशी जोडलेला मोबाईल (OTP साठी), PAN तपशील, व्यवसायाचे नाव व पत्ता, बँक खाते तपशील आणि व्यवसायाची माहिती.</p></details><span class="tag">व्यवसाय सेवा</span></article>
+<article class="card" data-cat="other"><div class="ico">📰</div><h3>गॅझेट (राजपत्र)</h3><p>राजपत्र अर्ज प्रक्रियेबाबत मार्गदर्शन.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>नावबदल/दुरुस्तीचा तपशील, आधार किंवा ओळखपत्र, पत्त्याचा पुरावा, प्रतिज्ञापत्र, फोटो आणि मागितलेली पूरक कागदपत्रे.</p></details><span class="tag">इतर सेवा</span></article>
+<article class="card" data-cat="other"><div class="ico">🖨️</div><h3>प्रिंट, झेरॉक्स व स्कॅन</h3><p>दस्तऐवज प्रिंटिंग, झेरॉक्स व स्कॅन सुविधा.</p><details class="documents"><summary>लागणारी कागदपत्रे पहा</summary><p>ज्या कागदपत्राची प्रिंट/झेरॉक्स/स्कॅन हवी आहे त्याची मूळ प्रत किंवा स्पष्ट डिजिटल प्रत. संवेदनशील कागदपत्रे फक्त आवश्यक तेव्हाच द्या.</p></details><span class="tag">डिजिटल सेवा</span></article>
+</div><div class="no-results" id="empty">माफ करा, ही सेवा सापडली नाही. कृपया दुसरा शब्द शोधा.</div>
+<p class="muted-note">येथे दिलेली कागदपत्रांची यादी प्राथमिक मार्गदर्शनासाठी आहे. अर्जाचा प्रकार, वय, परिस्थिती व सरकारी नियमांनुसार कागदपत्रे बदलू शकतात. अर्ज करण्यापूर्वी संबंधित अधिकृत पोर्टल/कार्यालयात खात्री करा. आम्ही अधिकृत शासकीय पोर्टलचे पर्याय/मार्गदर्शन देऊ शकतो; प्रमाणपत्रे संबंधित विभागाकडूनच जारी होतात.</p>
+</div></section>
+
+<div class="info-band"><h2>⚡ अर्जंट काढून मिळेल!</h2><p>डॉक्युमेंट व ऑनलाइन कामासाठी आजच संपर्क करा.</p></div>
+
+<section id="portals" style="background:#f4f7fc;padding:42px 0"><div class="wrap">
+<div class="heading"><small>OFFICIAL WEBSITES</small><h2>अधिकृत सरकारी पोर्टल</h2><p>अर्ज व नियमांची अंतिम खात्री संबंधित अधिकृत पोर्टलवर करा.</p></div>
+<div class="cards">
+<a class="card" href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener"><div class="ico">🏛️</div><h3>आपले सरकार</h3><p>महाराष्ट्र शासनाच्या विविध प्रमाणपत्र व सेवा.</p><span class="tag">अधिकृत पोर्टल उघडा ↗</span></a>
+<a class="card" href="https://digitallocker.gov.in/" target="_blank" rel="noopener"><div class="ico">🔐</div><h3>डिजिलॉकर</h3><p>डिजिटल कागदपत्रे व प्रमाणपत्रे.</p><span class="tag">अधिकृत पोर्टल उघडा ↗</span></a>
+<a class="card" href="https://www.incometax.gov.in/" target="_blank" rel="noopener"><div class="ico">🧾</div><h3>आयकर विभाग</h3><p>PAN व आयकर संबंधित अधिकृत माहिती.</p><span class="tag">अधिकृत पोर्टल उघडा ↗</span></a>
+</div></div></section>
+
+<section id="about"><div class="wrap about-grid">
+<div><div class="eyebrow" style="color:#1769aa">ABOUT US</div><h2 style="color:#123b75">सेवा मल्टिसर्व्हिसेस बद्दल</h2><p>घनसावंगी, जिल्हा जालना येथे डिजिटल व ऑनलाइन सेवा सहाय्य केंद्र. विविध अर्ज, कागदपत्रे आणि कॉम्प्युटर संबंधित कामांसाठी आमच्याशी संपर्क साधा.</p></div>
+<div class="about-box"><h3>आमची माहिती</h3><p><b>दुकान:</b> सेवा कॉम्प्युटर अँड मल्टिसर्व्हिसेस</p><p><b>मालक:</b> विक्की पवार</p><p><b>ठिकाण:</b> घनसावंगी, जालना, महाराष्ट्र</p><p><b>मोबाईल:</b> 7822039223</p></div>
+</div></section>
+<section><div class="wrap"><div class="heading"><small>HOW TO CONTACT</small><h2>सेवा कशी मिळवाल?</h2></div><div class="steps">
+<div class="step"><b>01</b><h3>सेवा निवडा</h3><p>वरील यादीतून तुम्हाला हवी असलेली सेवा शोधा.</p></div>
+<div class="step"><b>02</b><h3>आमच्याशी संपर्क करा</h3><p>फोन किंवा WhatsApp वर सेवेची चौकशी करा.</p></div>
+<div class="step"><b>03</b><h3>केंद्राला भेट द्या</h3><p>आवश्यक कागदपत्रे व पुढील प्रक्रियेची माहिती मिळवा.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><h2>तुमच्या कामासाठी संपर्क करा</h2><p>सेवेची माहिती, शुल्क आणि आवश्यक कागदपत्रांसाठी फोन किंवा WhatsApp करा.</p>
+<a class="btn" href="https://wa.me/917822039223?text=Namaskar%2C%20mala%20tumchya%20sevechi%20mahiti%20havi%20aahe." target="_blank" rel="noopener">WhatsApp: 7822039223</a>
+<a class="btn" style="background:transparent;color:#fff;border:1px solid #ffffff80" href="tel:+917822039223">कॉल करा</a>
+<p style="margin-bottom:0">पत्ता: घनसावंगी, जिल्हा जालना, महाराष्ट्र</p></div></div></section>
+</main>
+<footer>© 2026 सेवा मल्टिसर्व्हिसेस, घनसावंगी • विक्की पवार • 7822039223</footer>
+<a class="float" href="https://wa.me/917822039223" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+const search=document.getElementById('search'), cards=[...document.querySelectorAll('.card[data-cat]')], buttons=[...document.querySelectorAll('.filter')], empty=document.getElementById('empty');let category='all';
+function update(){const q=search.value.trim().toLocaleLowerCase();let count=0;cards.forEach(c=>{const matchCat=category==='all'||c.dataset.cat===category;const matchText=c.innerText.toLocaleLowerCase().includes(q);c.style.display=matchCat&&matchText?'':'none';if(matchCat&&matchText)count++;});empty.style.display=count?'none':'block'}
+search.addEventListener('input',update);buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.filter;update()}));
+</script>
+</body></html>
